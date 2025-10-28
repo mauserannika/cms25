@@ -1,0 +1,21 @@
+page {
+    includeCSS {
+        theme = EXT:projekt2025/Resources/Public/Scss/Theme/theme.scss
+    }
+
+    includeJSLibs {
+
+    }
+
+    includeJS {
+
+    }
+
+    includeJSFooterlibs {
+
+    }
+
+    includeJSFooter {
+        projekt2025_scripts = EXT:projekt2025/Resources/Public/JavaScript/main.js
+    }
+}

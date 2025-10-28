@@ -1,0 +1,4 @@
+name: fhooe/projekt2025
+label: 'Projekt2025'
+dependencies:
+  - bootstrap-package/full
